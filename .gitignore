@@ -1,0 +1,41 @@
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+*.tmp
+
+# Build artifacts
+build/
+dist/
+.dist/
+
+# Offline voice engines and models
+piper/
+vosk-model-small-en-us-0.15/
+
+# Android APK - upload separately through GitHub Releases
+*.apk
+
+# Local datasets and personal data
+*.pkl
+*.pickle
+*.db
+*.sqlite3
